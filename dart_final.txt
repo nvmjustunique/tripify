@@ -1,0 +1,7 @@
+﻿Analyzing lib...
+
+   info - views\home\category_detail_screen.dart:171:15 - The private field _wishlisted could be 'final'. Try making the field 'final'. - prefer_final_fields
+   info - views\home\listing_screen.dart:56:13 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - views\home\listing_screen.dart:58:13 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+
+3 issues found.

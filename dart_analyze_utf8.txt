@@ -1,0 +1,26 @@
+﻿Analyzing lib...
+
+   info - views\booking\stay_detail_screen.dart:75:34 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\booking\stay_detail_screen.dart:76:34 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\booking\stay_detail_screen.dart:76:38 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\home\category_detail_screen.dart:171:15 - The private field _wishlisted could be 'final'. Try making the field 'final'. - prefer_final_fields
+   info - views\home\category_detail_screen.dart:211:31 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\home\category_detail_screen.dart:255:38 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\home\category_detail_screen.dart:265:38 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\home\category_detail_screen.dart:265:42 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\home\home_screen.dart:53:41 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\home\home_screen.dart:459:38 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\home\home_screen.dart:460:38 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\home\home_screen.dart:460:42 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\home\listing_screen.dart:56:13 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - views\home\listing_screen.dart:58:13 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - views\profile\profile_screen.dart:104:30 - Missing type annotation. Try adding a type annotation. - strict_top_level_inference
+   info - views\trips\collaborative_trip_screen.dart:202:33 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\trips\my_trips_screen.dart:100:38 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\trips\my_trips_screen.dart:101:38 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\trips\my_trips_screen.dart:101:42 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\wishlist\wishlist_screen.dart:99:40 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\wishlist\wishlist_screen.dart:100:40 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - views\wishlist\wishlist_screen.dart:100:44 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+
+22 issues found.
